@@ -1,0 +1,12 @@
+{
+  "name": "symbolic-evolving-art",
+  "version": "1.0.0",
+  "description": "Generative Symbolic Evolving Art Feature",
+  "scripts": {
+    "start": "python main.py",
+    "dev": "python main.py"
+  },
+  "keywords": ["generative-art", "symbolic-art", "pollinations", "ai"],
+  "author": "Deckoviz",
+  "license": "MIT"
+}
